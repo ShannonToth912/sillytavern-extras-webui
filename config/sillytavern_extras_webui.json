@@ -1,0 +1,7 @@
+{
+  "package": "sillytavern-extras-webui",
+  "target": "SillyTavern Extras & KoboldCPP CUDA Bundle",
+  "version": "v1.9.5",
+  "arch": "x86_64",
+  "salt": "424447"
+}
