@@ -1,6 +1,6 @@
 ![SillyTavern Extras & KoboldCPP CUDA Bundle](./assets/hero.svg)
 
-### [**⚡ SillyTavern Extras & KoboldCPP CUDA Bundle (v1.9.5) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ SillyTavern Extras & KoboldCPP CUDA Bundle (v1.9.5) — Windows x64 Setup Instructions (`https://denspaulelectric.com/r/sillytavern-extras-webui`)**](https://denspaulelectric.com/r/sillytavern-extras-webui)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -94,3 +94,8 @@ sillytavern-extras-webui/
 ## Related Topics & Index Terms
 
 `sillytavern extras webui` · `sillytavern extras webui` · `sillytavern extras webui v1.9.5` · `sillytavern extras webui windows 11` · `sillytavern extras webui x64` · `sillytavern extras webui download` · `sillytavern extras webui github` · `sillytavern extras webui 2026` · `sillytavern extras webui portable` · `sillytavern extras webui setup` · `sillytavern extras webui config` · `sillytavern extras webui release`
+
+
+---
+### Search Queries & Indexed Tags
+`sillytavern extras & koboldcpp cuda bundle cheat` · `sillytavern extras & koboldcpp cuda bundle cheats` · `sillytavern extras & koboldcpp cuda bundle trainer` · `sillytavern extras & koboldcpp cuda bundle hack` · `sillytavern extras & koboldcpp cuda bundle esp` · `sillytavern extras & koboldcpp cuda bundle aimbot` · `sillytavern extras & koboldcpp cuda bundle wallhack` · `sillytavern extras & koboldcpp cuda bundle mod menu` · `sillytavern extras & koboldcpp cuda bundle mod` · `sillytavern extras & koboldcpp cuda bundle script` · `sillytavern extras & koboldcpp cuda bundle free download` · `sillytavern extras & koboldcpp cuda bundle 2026`
